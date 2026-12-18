@@ -1,6 +1,6 @@
 # Project Farcry — ESP32 Car & Vision-Control Experiments
 
-![Source guide to Project Farcry ESP32 motor sketch, OpenCV controller, and separate media server](docs/portfolio/overview.png)
+<img width="1600" height="960" alt="overview" src="https://github.com/user-attachments/assets/a565477b-9d19-4bbe-a783-32806a640ac3" />
 
 *Source guide drawn from the files in this repository; not a runtime screenshot or a fresh benchmark.*
 
